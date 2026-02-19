@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carta Natal - Gratuita y Funcional</title>
+    <!-- AstroChart desde jsDelivr (versión confirmada 2026) -->
+    <script src="https://cdn.jsdelivr.net/npm/@astrodraw/astrochart@3.0.2/dist/astrochart.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Generador de Carta Natal (Demo Gratuita)</h1>
+
+        <form id="natalForm">
+            <div class="form-group">
+                <label>Fecha (YYYY-MM-DD):</label>
+                <input type="date" id="birthDate" required>
+            </div>
+
+            <div class="form-group time-group">
+                <div><label>Hora:</label><input type="number" id="hh" min="0" max="23" required></div>
+                <div><label>Min:</label><input type="number" id="mm" min="0" max="59" required></div>
+                <div><label>Seg:</label><input type="number" id="ss" min="0" max="59" value="0"></div>
+            </div>
+
+            <div class="form-group">
+                <label>Lugar:</label>
+                <input type="text" id="place" placeholder="ej: Madrid, España" required>
+            </div>
+
+            <button type="submit">Generar Carta de Ejemplo</button>
+        </form>
+
+        <div id="result">
+            <div id="paper"></div>
+            <div id="info"></div>
+        </div>
+
+        <p style="text-align:center; margin-top:2rem; color:#aaa; font-size:0.9rem;">
+            Demo gratuita con datos fijos (cámbialos en script.js).<br>
+            Librería: @astrodraw/astrochart (SVG puro, sin API paga).
+        </p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
